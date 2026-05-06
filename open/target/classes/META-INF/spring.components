@@ -1,0 +1,3 @@
+cn.org.itool.open.config.OpenConfig=org.springframework.stereotype.Component
+cn.org.itool.open.config.OpenProperties=org.springframework.boot.context.properties.ConfigurationProperties
+cn.org.itool.open.template.OpenSignTemplate=org.springframework.stereotype.Component

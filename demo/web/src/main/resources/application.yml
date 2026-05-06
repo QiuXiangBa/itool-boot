@@ -1,0 +1,22 @@
+spring:
+  jackson:
+    serialization:
+      write-dates-as-timestamps: true
+  main:
+    allow-bean-definition-overriding: true #当出现相同名字的类进行注册时，准许覆盖注册
+  application:
+    name: java-server
+  profiles:
+    active: dev #默认为开发环境
+
+i-tool:
+  auth:
+    head-token-name: _ulToken
+    exclude-path: /health/status,/js/**,/css/**,/images/**,/open/**
+    exclude-path-auth: /health/status,/js/**,/css/**,/images/**,/open/**
+log:
+  dir: logs
+
+logging:
+  file:
+    name: ${log.dir}/${spring.application.name}.log # 日志文件名，全路径

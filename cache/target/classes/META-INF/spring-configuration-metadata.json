@@ -1,0 +1,75 @@
+{
+  "groups": [
+    {
+      "name": "i-tool.cache",
+      "type": "cn.org.itool.cache.config.IToolCacheProperties",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties"
+    },
+    {
+      "name": "i-tool.cache.redis",
+      "type": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties",
+      "sourceMethod": "public cn.org.itool.cache.config.IToolCacheProperties.IToolCacheRemoteProperties getRedis() "
+    },
+    {
+      "name": "i-tool.cache.redis.pool-config",
+      "type": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties$IToolCacheRemotePoolConfigProperties",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties",
+      "sourceMethod": "public cn.org.itool.cache.config.IToolCacheProperties.IToolCacheRemoteProperties.IToolCacheRemotePoolConfigProperties getPoolConfig() "
+    }
+  ],
+  "properties": [
+    {
+      "name": "i-tool.cache.cache-type",
+      "type": "java.lang.String",
+      "description": "缓存类型：REMOTE-redis; LOCAL-本地",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties"
+    },
+    {
+      "name": "i-tool.cache.redis.broadcast-channel",
+      "type": "java.lang.String",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties"
+    },
+    {
+      "name": "i-tool.cache.redis.database",
+      "type": "java.lang.Integer",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties"
+    },
+    {
+      "name": "i-tool.cache.redis.host",
+      "type": "java.lang.String",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties"
+    },
+    {
+      "name": "i-tool.cache.redis.password",
+      "type": "java.lang.String",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties"
+    },
+    {
+      "name": "i-tool.cache.redis.pool-config.max-idle",
+      "type": "java.lang.Integer",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties$IToolCacheRemotePoolConfigProperties"
+    },
+    {
+      "name": "i-tool.cache.redis.pool-config.max-total",
+      "type": "java.lang.Integer",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties$IToolCacheRemotePoolConfigProperties"
+    },
+    {
+      "name": "i-tool.cache.redis.pool-config.min-idle",
+      "type": "java.lang.Integer",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties$IToolCacheRemotePoolConfigProperties"
+    },
+    {
+      "name": "i-tool.cache.redis.port",
+      "type": "java.lang.Integer",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties"
+    },
+    {
+      "name": "i-tool.cache.redis.time-out",
+      "type": "java.lang.Integer",
+      "sourceType": "cn.org.itool.cache.config.IToolCacheProperties$IToolCacheRemoteProperties"
+    }
+  ],
+  "hints": []
+}

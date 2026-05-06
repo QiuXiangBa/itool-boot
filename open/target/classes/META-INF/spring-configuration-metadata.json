@@ -1,0 +1,42 @@
+{
+  "groups": [
+    {
+      "name": "i-tool.open",
+      "type": "cn.org.itool.open.config.OpenProperties",
+      "sourceType": "cn.org.itool.open.config.OpenProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "i-tool.open.app-id-name",
+      "type": "java.lang.String",
+      "description": "appId 的 form table 名",
+      "sourceType": "cn.org.itool.open.config.OpenProperties"
+    },
+    {
+      "name": "i-tool.open.exclude-path",
+      "type": "java.util.List<java.lang.String>",
+      "description": "排除的校验签名的uri",
+      "sourceType": "cn.org.itool.open.config.OpenProperties"
+    },
+    {
+      "name": "i-tool.open.head-sign-name",
+      "type": "java.lang.String",
+      "description": "sign 的 head名",
+      "sourceType": "cn.org.itool.open.config.OpenProperties"
+    },
+    {
+      "name": "i-tool.open.sign-expiration-time",
+      "type": "java.lang.Long",
+      "description": "签名过期时间，单位:ms",
+      "sourceType": "cn.org.itool.open.config.OpenProperties"
+    },
+    {
+      "name": "i-tool.open.sign-timestamp-name",
+      "type": "java.lang.String",
+      "description": "signTimestamp 的 form table 名",
+      "sourceType": "cn.org.itool.open.config.OpenProperties"
+    }
+  ],
+  "hints": []
+}

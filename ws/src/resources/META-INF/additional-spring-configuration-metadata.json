@@ -1,0 +1,77 @@
+{"properties": [
+  {
+    "name": "i-tool.ws.port",
+    "defaultValue": 3010,
+    "description": "服务器侦探端口."
+  },
+  {
+    "name": "i-tool.ws.netty-thread",
+    "defaultValue": 2,
+    "description": "netty处理线程数."
+  },
+  {
+    "name": "i-tool.ws.service-core-threads",
+    "defaultValue": 10,
+    "description": "处理业务的核心线程数."
+  },
+  {
+    "name": "i-tool.ws.service-queue-capacity",
+    "defaultValue": 500,
+    "description": "处理业务任务的队列最大长度."
+  },
+  {
+    "name": "i-tool.ws.idle-sec",
+    "defaultValue": 60,
+    "description": "没有接收到消息开始心跳时间."
+  },
+  {
+    "name": "i-tool.ws.idl-close-sec",
+    "defaultValue": 900,
+    "description": "没有接收到消息关闭连接时间."
+  },
+  {
+    "name": "i-tool.ws.path",
+    "defaultValue": "/ws",
+    "description": "地址."
+  },
+  {
+    "name": "i-tool.ws.heartbeat",
+    "defaultValue": 2,
+    "description": "心跳包时间: 单位秒."
+  },
+  {
+    "name": "i-tool.ws.http-heartbeat-path",
+    "defaultValue": "/",
+    "description": "http探测地址."
+  },
+  {
+    "name": "i-tool.ws.protocol",
+    "defaultValue": 0,
+    "description": "数据协议: 0-自定义; 1-pomelo."
+  },
+  {
+    "name": "i-tool.ws.link-protocol",
+    "defaultValue": 0,
+    "description": "通信协议: 0-wss; 1-ws."
+  },
+  {
+    "name": "i-tool.ws.host",
+    "defaultValue": "127.0.0.1",
+    "description": "ws连接域名."
+  },
+  {
+    "name": "i-tool.ws.aes-key",
+    "defaultValue": "t@MDQmbGYx3X#VEq",
+    "description": "AES 密钥."
+  },
+  {
+    "name": "i-tool.ws.broadcast-topic",
+    "defaultValue": "cn.org.itool.sys.ws.broadcast.message.default",
+    "description": "ws 广播消息topic."
+  },
+  {
+    "name": "i-tool.ws.broadcast-close-topic",
+    "defaultValue": "cn.org.itool.sys.ws.broadcast.close.message.default",
+    "description": "ws 关闭广播消息topic."
+  }
+]}

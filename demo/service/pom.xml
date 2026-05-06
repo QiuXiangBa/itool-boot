@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>cn.org.itool</groupId>
+        <artifactId>demo</artifactId>
+        <version>1.1.6</version>
+    </parent>
+
+    <artifactId>simple-service-demo</artifactId>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>cn.org.itool</groupId>
+            <artifactId>boot-starter-common</artifactId>
+        </dependency>
+
+        <!-- redis 服务依赖 -->
+        <dependency>
+            <groupId>cn.org.itool</groupId>
+            <artifactId>boot-starter-redis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.org.itool</groupId>
+            <artifactId>boot-starter-cache</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.org.itool</groupId>
+            <artifactId>boot-starter-lock</artifactId>
+        </dependency>
+
+        <!-- dao -->
+        <dependency>
+            <groupId>cn.org.itool</groupId>
+            <artifactId>simple-dao-demo</artifactId>
+        </dependency>
+
+
+    </dependencies>
+
+</project>

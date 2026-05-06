@@ -1,0 +1,107 @@
+{
+  "groups": [
+    {
+      "name": "i-tool.ws",
+      "type": "cn.org.itool.ws.framework.config.WsProperties",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "i-tool.ws.aes-key",
+      "type": "java.lang.String",
+      "description": "AES 密钥",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.broadcast-close-topic",
+      "type": "java.lang.String",
+      "description": "ws 关闭广播消息topic",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.broadcast-topic",
+      "type": "java.lang.String",
+      "description": "ws 广播消息topic",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.heartbeat",
+      "type": "java.lang.Integer",
+      "description": "心跳包时间: 单位秒",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.host",
+      "type": "java.lang.String",
+      "description": "ws连接域名",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.http-heartbeat-path",
+      "type": "java.lang.String",
+      "description": "http探测地址",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.idl-close-sec",
+      "type": "java.lang.Integer",
+      "description": "没有接收到消息关闭连接时间",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.idle-sec",
+      "type": "java.lang.Integer",
+      "description": "没有接收到消息开始心跳时间",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.link-protocol",
+      "type": "java.lang.Integer",
+      "description": "通信协议: 0-wss; 1-ws",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.netty-thread",
+      "type": "java.lang.Integer",
+      "description": "netty处理线程数",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.path",
+      "type": "java.lang.String",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.port",
+      "type": "java.lang.Integer",
+      "description": "服务器侦探端口",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.protocol",
+      "type": "java.lang.Integer",
+      "description": "数据协议: 0-自定义; 1-pomelo",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.rpc-user-id-head-name",
+      "type": "java.lang.String",
+      "description": "ws rpc 调用userId 的 head名",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.service-core-threads",
+      "type": "java.lang.Integer",
+      "description": "处理业务的核心线程数",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    },
+    {
+      "name": "i-tool.ws.service-queue-capacity",
+      "type": "java.lang.Integer",
+      "description": "处理业务任务的队列最大长度",
+      "sourceType": "cn.org.itool.ws.framework.config.WsProperties"
+    }
+  ],
+  "hints": []
+}

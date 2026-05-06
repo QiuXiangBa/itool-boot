@@ -1,0 +1,28 @@
+{"properties": [
+  {
+    "name": "i-tool.open.head-sign-name",
+    "defaultValue": "_ulSign",
+    "description": "sign的head名."
+  },
+  {
+    "name": "i-tool.open.app-id-name",
+    "defaultValue": "appId",
+    "description": "appId的form table名."
+  },
+  {
+    "name": "i-tool.open.sign-timestamp-name",
+    "defaultValue": "signTimestamp",
+    "description": "signTimestamp 的 form table 名."
+  },
+  {
+    "name": "i-tool.open.sign-expiration-time",
+    "defaultValue": "300000",
+    "description": "签名过期时间,单位:ms."
+  },
+  {
+    "name": "i-tool.open.exclude-path",
+    "defaultValue": ["/"],
+    "description": "排除的校验签名的uri."
+  }
+
+]}

@@ -1,0 +1,30 @@
+{
+  "groups": [
+    {
+      "name": "i-tool.auth",
+      "type": "cn.org.itool.web.config.WebProperties",
+      "sourceType": "cn.org.itool.web.config.WebProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "i-tool.auth.exclude-path",
+      "type": "java.util.List<java.lang.String>",
+      "description": "排除获取用户信息的uri",
+      "sourceType": "cn.org.itool.web.config.WebProperties"
+    },
+    {
+      "name": "i-tool.auth.exclude-path-auth",
+      "type": "java.util.List<java.lang.String>",
+      "description": "排除没有登录跳转登录页的uri",
+      "sourceType": "cn.org.itool.web.config.WebProperties"
+    },
+    {
+      "name": "i-tool.auth.head-token-name",
+      "type": "java.lang.String",
+      "description": "token 的 head名",
+      "sourceType": "cn.org.itool.web.config.WebProperties"
+    }
+  ],
+  "hints": []
+}

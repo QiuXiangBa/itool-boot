@@ -1,0 +1,40 @@
+{"properties": [
+  {
+    "name": "i-tool.sms.app-key"
+  },
+  {
+    "name": "i-tool.sms.app-secret"
+  },
+  {
+    "name": "i-tool.sms.auth-code-template-id",
+    "description": "短信模板id."
+  },
+  {
+    "name": "i-tool.sms.sdk-app-id",
+    "description": "sdk app id (腾讯云)."
+  },
+  {
+    "name": "i-tool.sms.sign-name",
+    "description": "短信签名."
+  },
+  {
+    "name": "i-tool.sms.engin",
+    "defaultValue": 1,
+    "description": "短信引擎: 1-云信;2-阿里云;3-腾讯云."
+  },
+  {
+    "name": "i-tool.sms.behavior-secret-id"
+  },
+  {
+    "name": "i-tool.sms.behavior-secret-key"
+  },
+  {
+    "name": "i-tool.sms.behavior-engin",
+    "defaultValue": 1,
+    "description": "行为验证码引擎: 1-易盾."
+  },
+  {
+    "name": "i-tool.sms.behavior-captcha-id",
+    "description": "行为验证码业务id."
+  }
+]}

@@ -1,0 +1,10 @@
+{
+  "groups": [],
+  "properties": [
+    {
+      "name": "i-tool.cache.cache-type",
+      "description": "缓存类型(默认:LOCAL): REMOTE-使用redis,需要配置redis; LOCAL-本地内存.",
+      "defaultValue": "LOCAL"
+    }
+  ]
+}

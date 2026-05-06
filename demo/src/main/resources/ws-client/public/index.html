@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>
+      Pomelo
+    </title>
+    <meta http-equiv="content-type" content="text/html;charset=utf-8" />
+    <meta http-equiv="content-style-type" content="text/css" />
+    <meta http-equiv="content-scripte-type" content="text/javascript" />
+    <meta name="author" content="netease" />
+    <meta name="version" content="1.0" />
+    <meta name="keywords" content="pomelo" />
+    <script src="js/lib/build/build.js" type="text/javascript"></script>
+    <script src="js/lib/vue.global.js"></script>
+    <script src="js/lib/axios.min.js"></script>
+    <script type="text/javascript">
+      require('boot');
+
+    </script>
+
+  </head>
+  <body>
+  <div id="app">
+    <div class="g-button">
+      <p>{{wsUrl}}</p>
+      <input id="getWs" type="button" value="获取长连接地址" onclick="getWs()"/>
+      <input id="connect" type="button" value="连接" onclick="connect()"/>
+      <input id="hello" type="button" value="hello" onclick="hello()"/>
+    </div>
+
+  </div>
+
+  </body>
+  <script type="text/javascript">
+
+    dateFot()
+
+    const instance = axios.create({
+      baseURL: 'http://127.0.0.1:8080',
+      timeout: 10000,
+    });
+    const { createApp, ref } = Vue
+    const wsUrl = ref('-')
+    createApp({
+      setup() {
+        return {
+          wsUrl
+        }
+      }
+    }).mount('#app')
+
+    var pomelo = window.pomelo;
+    function connect() {
+      pomelo.init({
+        host: "",
+        port: "",
+        url: wsUrl.value,
+        log: true
+      }, function() {
+
+      });
+    }
+    function hello(){
+      pomelo.request("/api/home/hello", {}, function(data) {
+        console.log(data)
+        alert(data)
+      });
+      pomelo.on('onPetInfo', function(data) {
+        console.log(data)
+      });
+    }
+    function getWs(){
+      instance.get('/open/api/ws')
+              .then(response => {
+                // 将响应数据保存到 items 中
+                this.items = response.data;
+                wsUrl.value=response.data;
+              })
+              .catch(error => {
+                console.error('There was an error fetching the data!', error);
+              });
+    }
+    function dateFot(){
+      const date = new Date(1721536392000);
+      console.log(date)
+      const year = date.getFullYear();
+      const month = ("0" + (date.getMonth() + 1)).slice(-2); // 月份从0开始，所以+1
+      const day = ("0" + date.getDate()).slice(-2);  // 使用 getDate
+      const hours = ("0" + date.getHours()).slice(-2);
+      const minutes = ("0" + date.getMinutes()).slice(-2);
+      const seconds = ("0" + date.getSeconds()).slice(-2);
+
+      const formattedDateTime = `${year}-${month}-${day}T${hours}:${minutes}:${seconds}Z`;
+
+      // 使用 Intl.DateTimeFormat 进行格式化
+      const formatter = new Intl.DateTimeFormat('zh-CN', {
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        timeZone: 'Asia/Shanghai'
+      });
+
+      const formattedDate = formatter.format(date);
+
+      console.log(formattedDateTime);
+      console.log(formattedDate);
+    }
+  </script>
+</html>

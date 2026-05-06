@@ -1,0 +1,18 @@
+{
+  "groups": [
+    {
+      "name": "i-tool.redis",
+      "type": "cn.org.itool.redis.config.IToolRedisProperties",
+      "sourceType": "cn.org.itool.redis.config.IToolRedisProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "i-tool.redis.enable-transaction-support",
+      "type": "java.lang.Boolean",
+      "description": "开启事务支持",
+      "sourceType": "cn.org.itool.redis.config.IToolRedisProperties"
+    }
+  ],
+  "hints": []
+}

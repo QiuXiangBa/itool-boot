@@ -1,0 +1,5 @@
+cn.org.itool.web.WebService=org.springframework.stereotype.Component
+cn.org.itool.web.config.WebConfig=org.springframework.stereotype.Component
+cn.org.itool.web.config.WebProperties=org.springframework.boot.context.properties.ConfigurationProperties
+cn.org.itool.web.handler.FrameGlobalExceptionHandler=org.springframework.stereotype.Component
+cn.org.itool.web.template.WebLoginTemplate=org.springframework.stereotype.Component

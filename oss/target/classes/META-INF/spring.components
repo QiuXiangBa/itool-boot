@@ -1,0 +1,5 @@
+cn.org.itool.oss.config.OssConfig=org.springframework.stereotype.Component
+cn.org.itool.oss.config.OssProperties=org.springframework.boot.context.properties.ConfigurationProperties
+cn.org.itool.oss.convert.StsTokenInfoConvertImpl=javax.annotation.processing.Generated
+cn.org.itool.oss.strategy.impl.AliOssStrategyImpl=org.springframework.stereotype.Component
+cn.org.itool.oss.strategy.impl.TenOssStrategyImpl=org.springframework.stereotype.Component

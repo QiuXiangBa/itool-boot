@@ -1,0 +1,61 @@
+{
+  "groups": [
+    {
+      "name": "i-tool.oss",
+      "type": "cn.org.itool.oss.config.OssProperties",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "i-tool.oss.access-key-id",
+      "type": "java.lang.String",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    },
+    {
+      "name": "i-tool.oss.access-secret",
+      "type": "java.lang.String",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    },
+    {
+      "name": "i-tool.oss.bucket-name",
+      "type": "java.lang.String",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    },
+    {
+      "name": "i-tool.oss.endpoint",
+      "type": "java.lang.String",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    },
+    {
+      "name": "i-tool.oss.engin",
+      "type": "java.lang.Integer",
+      "description": "1-阿里云; 2-腾讯云",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    },
+    {
+      "name": "i-tool.oss.region-id",
+      "type": "java.lang.String",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    },
+    {
+      "name": "i-tool.oss.role-arn",
+      "type": "java.lang.String",
+      "description": "RAM角色的RamRoleArn（阿里云）",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    },
+    {
+      "name": "i-tool.oss.role-session-name",
+      "type": "java.lang.String",
+      "description": "自定义角色会话名称，用来区分不同的令牌（阿里云）",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    },
+    {
+      "name": "i-tool.oss.sts-expiration",
+      "type": "java.lang.Long",
+      "description": "过期时间：单位s",
+      "sourceType": "cn.org.itool.oss.config.OssProperties"
+    }
+  ],
+  "hints": []
+}

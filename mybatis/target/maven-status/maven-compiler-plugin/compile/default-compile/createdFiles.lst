@@ -1,0 +1,4 @@
+cn/org/itool/mybatis/config/MyBatisPlusConfig.class
+cn/org/itool/mybatis/utils/MyBatisUtil.class
+META-INF/spring.components
+cn/org/itool/mybatis/MybatisImportSelector.class

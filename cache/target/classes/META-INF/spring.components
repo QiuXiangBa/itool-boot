@@ -1,0 +1,2 @@
+cn.org.itool.cache.config.IToolCacheConfig=org.springframework.stereotype.Component
+cn.org.itool.cache.config.IToolCacheProperties=org.springframework.boot.context.properties.ConfigurationProperties

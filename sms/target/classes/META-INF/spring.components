@@ -1,0 +1,6 @@
+cn.org.itool.sms.config.SmsConfig=org.springframework.stereotype.Component
+cn.org.itool.sms.config.SmsProperties=org.springframework.boot.context.properties.ConfigurationProperties
+cn.org.itool.sms.strategy.impl.AliYunSmsStrategyImpl=org.springframework.stereotype.Component
+cn.org.itool.sms.strategy.impl.DunSmsBehaviorStrategyImpl=org.springframework.stereotype.Component
+cn.org.itool.sms.strategy.impl.TencentSmsStrategyImpl=org.springframework.stereotype.Component
+cn.org.itool.sms.strategy.impl.YunXinSmsStrategyImpl=org.springframework.stereotype.Component

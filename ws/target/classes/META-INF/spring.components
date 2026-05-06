@@ -1,0 +1,16 @@
+cn.org.itool.ws.WsService=org.springframework.stereotype.Component
+cn.org.itool.ws.WsStarter=org.springframework.stereotype.Component
+cn.org.itool.ws.component.AESComponent=org.springframework.stereotype.Component
+cn.org.itool.ws.framework.comment.BroadcastComment=org.springframework.stereotype.Component
+cn.org.itool.ws.framework.comment.BroadcastRegisterComment=org.springframework.stereotype.Component
+cn.org.itool.ws.framework.config.WsConfigure=org.springframework.stereotype.Component
+cn.org.itool.ws.framework.config.WsConfigure$CommonsConfigure=org.springframework.stereotype.Component
+cn.org.itool.ws.framework.config.WsProperties=org.springframework.boot.context.properties.ConfigurationProperties
+cn.org.itool.ws.framework.convert.BizWsMessageConvertImpl=javax.annotation.processing.Generated
+cn.org.itool.ws.framework.listener.WsListenerHandel=org.springframework.stereotype.Component
+cn.org.itool.ws.framework.listener.WsListenerImpl=org.springframework.stereotype.Component
+cn.org.itool.ws.framework.ws.WsServer=org.springframework.stereotype.Component
+cn.org.itool.ws.service.impl.ValidationService=org.springframework.stereotype.Component
+cn.org.itool.ws.service.impl.WsMethodInvokeAspectServiceImpl=org.springframework.stereotype.Component
+cn.org.itool.ws.template.AuthTemplate=org.springframework.stereotype.Component
+cn.org.itool.ws.template.WsLoginTemplate=org.springframework.stereotype.Component

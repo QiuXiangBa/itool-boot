@@ -1,0 +1,72 @@
+{
+  "groups": [
+    {
+      "name": "i-tool.sms",
+      "type": "cn.org.itool.sms.config.SmsProperties",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "i-tool.sms.app-key",
+      "type": "java.lang.String",
+      "description": "appKey",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    },
+    {
+      "name": "i-tool.sms.app-secret",
+      "type": "java.lang.String",
+      "description": "appSecret",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    },
+    {
+      "name": "i-tool.sms.auth-code-template-id",
+      "type": "java.lang.String",
+      "description": "短信验证码模板id",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    },
+    {
+      "name": "i-tool.sms.behavior-captcha-id",
+      "type": "java.lang.String",
+      "description": "验证码id",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    },
+    {
+      "name": "i-tool.sms.behavior-engin",
+      "type": "java.lang.Integer",
+      "description": "行为验证码引擎: 1-易盾",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    },
+    {
+      "name": "i-tool.sms.behavior-secret-id",
+      "type": "java.lang.String",
+      "description": "密钥对id",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    },
+    {
+      "name": "i-tool.sms.behavior-secret-key",
+      "type": "java.lang.String",
+      "description": "密钥对key",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    },
+    {
+      "name": "i-tool.sms.engin",
+      "type": "java.lang.Integer",
+      "description": "1-云信; 2-阿里云; 3-腾讯云",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    },
+    {
+      "name": "i-tool.sms.sdk-app-id",
+      "type": "java.lang.String",
+      "description": "sdk app id (腾讯云)",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    },
+    {
+      "name": "i-tool.sms.sign-name",
+      "type": "java.lang.String",
+      "description": "签名名",
+      "sourceType": "cn.org.itool.sms.config.SmsProperties"
+    }
+  ],
+  "hints": []
+}

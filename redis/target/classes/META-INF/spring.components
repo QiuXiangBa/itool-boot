@@ -1,0 +1,2 @@
+cn.org.itool.redis.config.IToolRedisProperties=org.springframework.boot.context.properties.ConfigurationProperties
+cn.org.itool.redis.config.RedisConfig=org.springframework.stereotype.Component
